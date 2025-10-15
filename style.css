@@ -1,0 +1,111 @@
+body {
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+header{
+    background-image: url("Rectangle 1.png");
+    height:300px ;
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px;
+}
+
+body{
+    margin: 0;
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 20px;
+    color: blueviolet;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: lightblue;
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+}
+
+.text{
+    width: 500px;
+}
+
+.containar{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+article{
+    padding: 20px;
+}
+
+.feedback{
+    display: flex;
+}
+
+h2 {
+    text-align: center;
+}
+
+footer{
+    background-image: url("Rectangle\ 28.png");
+}
+
+footer p{
+    color: royalblue;
+}
+
+.red{
+    color: red;
+}
+
+.back{
+    padding-left: 50px;
+    display: flex;
+    margin-bottom: 35px;
+}
+
+a:hover{
+    background-image: linear-gradient(white, lightblue);
+    box-shadow: 0 10px 5px navy, 0 20px 5px 0 royalblue;
+    transition: 0.5s linear;
+}
+
+article img:hover{
+    transform: scale(1.1);
+    transition: 1s;
+    box-shadow: 0 10px 5px pink;
+}
+
+article img{
+    border-radius: 100px;
+}
+
+.best{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.best img:hover{
+    transform: scale(1.05);
+    transition: 1s;
+    box-shadow: 0 10px 5px pink;
+}
+
+.best img{
+    border-radius: 100px;
+}
